@@ -1,4 +1,4 @@
-央视频道,#genre#
+📡央视频道,#genre#
 CCTV1,https://live.chinacert.cftest5.cn/cnmg/live/608807420
 CCTV2,https://live.chinacert.cftest5.cn/cnmg/live/631780532
 CCTV3,https://live.chinacert.cftest5.cn/cnmg/live/624878271
@@ -132,7 +132,7 @@ CEC国际健康,http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
 重温经典,http://rihou.cc:555/tv/[Pd]重温经典
 
 
-📡卫视咪咕,#genre#
+🛰️卫视频道,#genre#
 江苏卫视,http://14.204.32.194:6410/00000003/2/H_JSWS?virtualDomain=00000003.live_hls.zte.com
 浙江卫视,http://14.204.32.194:6410/00000003/2/H_ZJWS?virtualDomain=00000003.live_hls.zte.com
 东方卫视,http://14.204.32.194:6410/00000003/2/H_DFWS?virtualDomain=00000003.live_hls.zte.com
@@ -272,7 +272,7 @@ CEC国际健康,http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
 金色剧场,http://m.061899.xyz/mg/jsjc
 乡村振兴,http://m.061899.xyz/mg/xczx
 
-🌍 央视付费,#genre#
+📺央视付费,#genre#
 央视精品,http://107.150.60.122/live/ysjp.m3u8
 央视精品,http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
 央视精品,https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
@@ -333,7 +333,7 @@ CEC国际健康,http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
 高尔夫网球,http://tonyk.56301232.xyz:3477/rtp/239.37.0.230:5540
 卫生健康,http://tonyk.56301232.xyz:3477/rtp/239.37.0.229:5540
 
-🌹辽宁地区,#genre#
+🌍辽宁地区,#genre#
 辽宁影视,http://lihetl.com:9527/rtp/232.0.0.97:8534
 辽宁影视,http://www.lihetl.com:9527/rtp/232.0.0.97:8534
 辽宁影视,http://xiaoya.ayemovie.top:5555/rtp/232.0.0.97:8534
